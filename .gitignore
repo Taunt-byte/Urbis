@@ -1,0 +1,9 @@
+build/
+*.exe
+*.o
+*.obj
+.vscode/
+src/output/
+src/build/
+urbis_save.dat
+*.dat.tmp
